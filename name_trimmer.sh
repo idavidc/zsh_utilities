@@ -11,7 +11,7 @@ for file in "$dir"/*; do
     new_name="${file#*] }"
     
     # Rename the file
-    mv "$file" "$new_name"
+    mv -n "$file" "$new_name"
     echo "Renamed: '$file' -> '$new_name'"
   fi
 done
